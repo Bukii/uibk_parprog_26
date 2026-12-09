@@ -38,6 +38,7 @@ for that assignment have to be handed in via OLAT by 17:00 on the previous day
 | 2026-11-25 | [7](07)    | Dependence Analysis                                         |
 | 2026-12-02 | [8](08)    | Auto-vectorization, dependence analysis                     |
 | 2026-12-09 | [9](09)    | First touch, OpenMP affinity and tasks                      |
+| 2026-12-16 | [10](10)   | Vectorization                                               |
 
 ## General Information
 
