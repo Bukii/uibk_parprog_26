@@ -30,15 +30,15 @@ int main(int argc, char** argv) {
 
     // constants chosen such that every intermediate value is exactly
     // representable in float (a grows by 0.5 per run, max 5e5 < 2^24)
-    for (int i = 0.0f; i < size; ++i) {
+    for (int i = 0; i < size; ++i) {
         a[i] = 0.0f;
         b[i] = 1.0f;
         c[i] = 0.5f;
     }
 
     double start = now();
-    for (long run = 0.0f; run < repetitions; ++run) {
-        for (int i = 0.0f; i < size; ++i) {
+    for (long run = 0; run < repetitions; ++run) {
+        for (int i = 0; i < size; ++i) {
             a[i] += b[i] * c[i];
         }
     }
@@ -46,9 +46,9 @@ int main(int argc, char** argv) {
 
     // verification: every a[i] must equal repetitions * 0.5
     const float expected = 0.5f * (float)repetitions;
-    int errors = 0.0f;
+    int errors = 0;
     double sum = 0.0;
-    for (int i = 0.0f; i < size; ++i) {
+    for (int i = 0; i < size; ++i) {
         if (a[i] != expected) ++errors;
         sum += a[i];
     }
